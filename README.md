@@ -8,22 +8,6 @@
 design, perceptual data visualization, animation science, rehearsal intelligence, and a
 30-point anti-AI-slop detector. Complements Anthropic's built-in PPTX skill.
 
-## What Makes This Different
-
-| Capability | ppt-creator | frontend-slides | academic-pptx | ktundwal | **useSlideKit** |
-|-----------|-------------|----------------|---------------|----------|-------------|
-| Audience-adaptive design | Questionnaire | No | Academic only | No | **5 profiles with different rules for everything** |
-| Projection-aware color | No | No | No | No | **Screen vs projector palettes + distance rules** |
-| Presentation typography | Basic sizes | No | Minimal | No | **Distance-based sizing, char count limits** |
-| 3-Second Glance Test | No | No | Ghost Deck | No | **5 failure modes, testable per slide** |
-| Narrative frameworks | Pyramid Principle | No | SCR only | No | **4 frameworks with selection criteria** |
-| Anti-AI-slop detection | No | "Anti-slop" mention | No | No | **30 enumerated patterns with specific fixes** |
-| Animation science | No | CSS animations | No | No | **Audience-budgeted motion with timing tables** |
-| Rehearsal intelligence | 45-60s notes | No | No | No | **Per-slide timing, delivery cues, Q&A prep** |
-| Data viz precision | Chart dictionary | No | Exhibit rules | No | **Selection matrix, aspect ratios, annotation rules, perceptual encoding** |
-| Quality rubric | 75-point, 10 items | No | Implicit | Visual QA | **100-point, 10 dimensions, testable criteria** |
-| Slide-level specs | Templates | No | Per-type rules | No | **Exact measurements per slide type** |
-
 ## Install
 
 ```bash
